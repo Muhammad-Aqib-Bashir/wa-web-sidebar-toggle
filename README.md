@@ -12,6 +12,7 @@ panel — perfect for screen sharing, distraction-free reading, or just reclaimi
 
 ![Manifest V3](https://img.shields.io/badge/manifest-v3-blue)
 ![Permissions](https://img.shields.io/badge/permissions-storage%20only-brightgreen)
+[![Website](https://img.shields.io/badge/Website-whatsapp--web--sidebar--toggle-0b7a5e?logo=googlechrome&logoColor=white)](https://whatsapp-web-sidebar-toggle.kmapsolver.online/?utm_source=github&utm_medium=readme&utm_campaign=organic)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/kcecmmnkmpoeociooaffmimbpljdmglj.svg)](https://chromewebstore.google.com/detail/kcecmmnkmpoeociooaffmimbpljdmglj?utm_source=github&utm_medium=readme&utm_campaign=organic)
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](LICENSE)
 
