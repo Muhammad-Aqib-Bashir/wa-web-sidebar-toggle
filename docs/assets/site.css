@@ -219,7 +219,7 @@ kbd {
 }
 .hero .wrap {
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
+  grid-template-columns: 1fr 1.1fr;
   gap: 56px;
   align-items: center;
 }
@@ -274,32 +274,35 @@ kbd {
 
 .browser {
   background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 14px;
+  border: 1px solid rgba(11, 122, 94, 0.35);
+  border-radius: 16px;
   box-shadow:
-    0 24px 60px rgba(23, 33, 28, 0.12),
-    0 2px 6px rgba(23, 33, 28, 0.05);
+    0 0 0 6px rgba(11, 122, 94, 0.08),
+    0 30px 70px rgba(11, 122, 94, 0.28),
+    0 0 130px rgba(255, 214, 107, 0.35),
+    0 2px 6px rgba(23, 33, 28, 0.08);
   overflow: hidden;
+  transition: box-shadow 0.4s ease;
 }
-.browser-bar {
-  display: flex;
-  gap: 6px;
-  padding: 12px 14px;
-  background: #f3f1ea;
-  border-bottom: 1px solid var(--line);
-}
-.browser-bar span {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: #d8d4c8;
+.browser:hover,
+.browser:focus-within {
+  box-shadow:
+    0 0 0 6px rgba(11, 122, 94, 0.14),
+    0 36px 80px rgba(11, 122, 94, 0.36),
+    0 0 150px rgba(255, 214, 107, 0.45),
+    0 2px 6px rgba(23, 33, 28, 0.08);
 }
 .browser video {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  /* The recording is 1920x1136 and already shows Chrome's own toolbar, so there is
+     no fake browser bar above it. The box is cropped to 1920x1062 to drop the
+     Windows taskbar at the bottom of the recording and avoid any other cropping. */
+  aspect-ratio: 1919 / 1061;
   object-fit: cover;
+  object-position: top;
   background: #0b141a;
+  cursor: pointer;
 }
 
 /* ── Page body: contents rail + article ──────────────── */
@@ -857,5 +860,64 @@ kbd {
   }
   * {
     transition: none !important;
+  }
+}
+
+/* ── Simple info pages (privacy, terms, about, contact) ─ */
+.article .meta {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  margin-bottom: 28px;
+}
+.article .summary {
+  background: var(--accent-soft);
+  border: 1px solid #bfe0d2;
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  color: var(--ink-2);
+}
+.article .todo {
+  margin: 0 0 1em;
+}
+.contact-cards {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+.contact-cards a {
+  display: block;
+  height: 100%;
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--ink);
+}
+.contact-cards a:hover {
+  border-color: var(--accent);
+}
+.contact-cards small {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+.contact-cards strong {
+  display: block;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+  .contact-cards strong {
+    font-size: 0.9375rem;
   }
 }
