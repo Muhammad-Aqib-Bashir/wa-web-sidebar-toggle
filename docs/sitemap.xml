@@ -6,7 +6,7 @@
 
   <url>
     <loc>https://whatsapp-web-sidebar-toggle.kmapsolver.online/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-06</lastmod>
 
     <image:image>
       <image:loc>https://whatsapp-web-sidebar-toggle.kmapsolver.online/icons/icon128.png</image:loc>
@@ -24,7 +24,12 @@
 
   <url>
     <loc>https://whatsapp-web-sidebar-toggle.kmapsolver.online/privacy-policy/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+
+  <url>
+    <loc>https://whatsapp-web-sidebar-toggle.kmapsolver.online/about/</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
 
 </urlset>
